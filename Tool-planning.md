@@ -24,7 +24,7 @@ date RA  Dec  Sigma(<R)  Sigma(<J)  ...
 1. Output to user.
 
 # Database format
-10 x 10 arcmin^2 bins produces ~1.5x10^6 tiles.
+10 x 10 arcmin2 bins produces ~1.5e6 tiles.
 
 About 44e6 stars brighter than 14th mag in the sky.  Two double and a single float = 40 bytes, yields ~2 GB in R-band.
 
