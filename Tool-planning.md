@@ -25,6 +25,7 @@ date RA  Dec  Sigma(<R)  Sigma(<J)  ...
 
 # Database format
 * 10 x 10 arcmin2 bins produces ~1.5e6 tiles.
+* Look at HEALPix http://adsabs.harvard.edu/abs/2005ApJ...622..759G http://astropy-healpix.readthedocs.io/en/latest/
 * About 44e6 stars brighter than 14th mag in the sky.  An integer index plus three doubles (RA, Dec, magnitude), yields ~1.5 GB.
 * Testing with Sqlite's R*tree query, used in geospatial queries.  It requires min and max for each coordinate (they can be equal).  This doubles the database volume.
 
